@@ -14,6 +14,7 @@ Enlace al vídeo de explicación: https://youtu.be/zgtcTXS0PQI
 
 - 🌐 **Producción Web (Vercel):** https://traveling-together-503.vercel.app/
 - 📱 **Aplicación Móvil (Android / React Native):** Directorio [`mobile/`](./mobile)
+- 🎨 **Sistema de Diseño y Mockups en Figma:** [Traveling Together 503 — UI/UX Design System & Wireframes](https://www.figma.com/design/J6TpQFbYebH3Inas2APGMl/Traveling-Together-503---UI-UX-Design-System---Wireframes?node-id=3-2&p=f&t=paekpM9ihYITlpiu-0)
 
 ---
 
@@ -26,7 +27,31 @@ Enlace al vídeo de explicación: https://youtu.be/zgtcTXS0PQI
 | 3 | **Autenticación completa (correo y redes sociales) en ambas plataformas** | Email/Password + **Google Sign-In** tanto en Web (`signInWithPopup` en [`useAuthLogic.ts`](./src/app/hooks/useAuthLogic.ts)) como en Móvil (`@react-native-google-signin/google-signin` en [`mobile/src/context/AuthContext.tsx`](./mobile/src/context/AuthContext.tsx)), con auto-creación idempotente de perfil en `users/{uid}`. |
 | 4 | **Módulos principales y secundarios implementados y funcionales** | **Cliente:** Catálogo con filtros por categoría y buscador, Detalle con galería y Cotizador WhatsApp, Mis Reservas con filtros/cancelación y Mi Perfil (`/perfil`). **Admin:** Dashboard de métricas y CRUD completo de Flota, Rutas, Viajes Programados y Reservaciones en Web y Móvil. |
 | 5 | **Persistencia de datos en Firestore compartida entre web y móvil** | Colecciones compartidas (`users`, `routes`, `vehicles`, `trips`, `reservations`), transacciones atómicas de cupo (`adminDb.runTransaction`) y reglas de seguridad en [`firestore.rules`](./firestore.rules). |
-| 6 | **Implementación de Licencia Creative Commons en el repositorio** | Licencia **CC BY-NC-SA 4.0** en [`LICENSE`](./LICENSE), metadatos SPDX en `package.json` y aviso legal en pies de página Web y Móvil. |
+| 6 | **Diseño UX/UI profesional coherente con los mockups de Figma de la Etapa 1** | Identidad visual unificada (paleta `#111827` / `#F9FAFB`, jerarquía tipográfica y componentes consistentes entre Web y Móvil). |
+| 7 | **Mockups publicados en el README del repositorio** | Sección [🎨 Diseño UX/UI y Mockups (Figma)](#-diseño-uxui-y-mockups-figma) con enlace al proyecto de Figma y vistas embebidas desde [`public/images/`](./public/images). |
+| 8 | **Implementación de Licencia Creative Commons en el repositorio** | Licencia **CC BY-NC-SA 4.0** en [`LICENSE`](./LICENSE), metadatos SPDX en `package.json` y aviso legal en pies de página Web y Móvil. |
+| 9 | **Repositorio GitHub estructurado y documentado** | Ramas de trabajo (`main`, `dev`), autoría registrada y documentación técnica completa. |
+
+---
+
+## 🎨 Diseño UX/UI y Mockups (Figma)
+
+🔗 **Proyecto interactivo en Figma:** [Traveling Together 503 — UI/UX Design System & Wireframes](https://www.figma.com/design/J6TpQFbYebH3Inas2APGMl/Traveling-Together-503---UI-UX-Design-System---Wireframes?node-id=3-2&p=f&t=paekpM9ihYITlpiu-0)
+
+### 1. Inicio, Catálogo de Rutas y Contacto
+| Home (Hero y Métricas) | Catálogo de Rutas y Filtros | Contacto WhatsApp y Footer |
+| :---: | :---: | :---: |
+| ![Home Móvil](./public/images/vistas%20movil_page-0001.jpg) | ![Catálogo de Rutas](./public/images/vistas%20movil_page-0002.jpg) | ![Contacto y Footer](./public/images/vistas%20movil_page-0003.jpg) |
+
+### 2. Panel de Administrador y Mis Reservas (Cliente)
+| Panel de Control Admin (Métricas) | Gestión de Reservaciones (Admin) | Mis Reservas (Vista Cliente) |
+| :---: | :---: | :---: |
+| ![Panel Admin Métricas](./public/images/vistas%20movil_page-0004.jpg) | ![Gestión de Reservaciones](./public/images/vistas%20movil_page-0005.jpg) | ![Mis Reservas Cliente](./public/images/vistas%20movil_page-0006.jpg) |
+
+### 3. Detalle de Ruta, Galería e Información del Servicio
+| Detalle de Ruta (Encabezado) | Incluye, Acciones y Galería | Detalles del Servicio y Pagos |
+| :---: | :---: | :---: |
+| ![Detalle de Ruta 1](./public/images/vistas%20movil_page-0007.jpg) | ![Detalle de Ruta 2](./public/images/vistas%20movil_page-0008.jpg) | ![Detalle de Ruta 3](./public/images/vistas%20movil_page-0009.jpg) |
 
 ---
 
