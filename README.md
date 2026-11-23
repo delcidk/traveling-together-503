@@ -12,29 +12,13 @@ Enlace al vídeo de explicación: https://youtu.be/zgtcTXS0PQI
 
 **Traveling Together 503** es una solución multiplataforma (Web en **React + Next.js** y Móvil en **React Native + Expo**) desarrollada para gestionar los servicios de una agencia de transporte privado para turistas y viajeros en Centroamérica (El Salvador, Guatemala, Nicaragua).
 
-- 🌐 **Producción Web (Vercel):** https://traveling-together-503.vercel.app/
-- 📱 **Aplicación Móvil (Android / React Native):** Directorio [`mobile/`](./mobile)
-- 🎨 **Sistema de Diseño y Mockups en Figma:** [Traveling Together 503 — UI/UX Design System & Wireframes](https://www.figma.com/design/J6TpQFbYebH3Inas2APGMl/Traveling-Together-503---UI-UX-Design-System---Wireframes?node-id=3-2&p=f&t=paekpM9ihYITlpiu-0)
+- **Producción Web (Vercel):** https://traveling-together-503.vercel.app/
+- **Aplicación Móvil (Android / React Native):** Directorio [`mobile/`](./mobile)
+- **Sistema de Diseño y Mockups en Figma:** [Traveling Together 503 — UI/UX Design System & Wireframes](https://www.figma.com/design/J6TpQFbYebH3Inas2APGMl/Traveling-Together-503---UI-UX-Design-System---Wireframes?node-id=3-2&p=f&t=paekpM9ihYITlpiu-0)
 
 ---
 
-## ✅ Cumplimiento de Requerimientos — Entrega Final
-
-| # | Requerimiento | Implementación en el Repositorio |
-|---|---|---|
-| 1 | **Versión web funcional en React + Next.js desplegada en Vercel** | App Router en [`src/app/`](./src/app) + API REST en [`src/app/api/`](./src/app/api), desplegada en [traveling-together-503.vercel.app](https://traveling-together-503.vercel.app/). |
-| 2 | **Versión móvil funcional en React Native con Firebase integrado** | App nativa en [`mobile/`](./mobile) con Expo SDK 57, Expo Router, Firebase Auth (`AsyncStorage`) y Firestore (`onSnapshot`). |
-| 3 | **Autenticación completa (correo y redes sociales) en ambas plataformas** | Email/Password + **Google Sign-In** tanto en Web (`signInWithPopup` en [`useAuthLogic.ts`](./src/app/hooks/useAuthLogic.ts)) como en Móvil (`@react-native-google-signin/google-signin` en [`mobile/src/context/AuthContext.tsx`](./mobile/src/context/AuthContext.tsx)), con auto-creación idempotente de perfil en `users/{uid}`. |
-| 4 | **Módulos principales y secundarios implementados y funcionales** | **Cliente:** Catálogo con filtros por categoría y buscador, Detalle con galería y Cotizador WhatsApp, Mis Reservas con filtros/cancelación y Mi Perfil (`/perfil`). **Admin:** Dashboard de métricas y CRUD completo de Flota, Rutas, Viajes Programados y Reservaciones en Web y Móvil. |
-| 5 | **Persistencia de datos en Firestore compartida entre web y móvil** | Colecciones compartidas (`users`, `routes`, `vehicles`, `trips`, `reservations`), transacciones atómicas de cupo (`adminDb.runTransaction`) y reglas de seguridad en [`firestore.rules`](./firestore.rules). |
-| 6 | **Diseño UX/UI profesional coherente con los mockups de Figma de la Etapa 1** | Identidad visual unificada (paleta `#111827` / `#F9FAFB`, jerarquía tipográfica y componentes consistentes entre Web y Móvil). |
-| 7 | **Mockups publicados en el README del repositorio** | Sección [🎨 Diseño UX/UI y Mockups (Figma)](#-diseño-uxui-y-mockups-figma) con enlace al proyecto de Figma y vistas embebidas desde [`public/images/`](./public/images). |
-| 8 | **Implementación de Licencia Creative Commons en el repositorio** | Licencia **CC BY-NC-SA 4.0** en [`LICENSE`](./LICENSE), metadatos SPDX en `package.json` y aviso legal en pies de página Web y Móvil. |
-| 9 | **Repositorio GitHub estructurado y documentado** | Ramas de trabajo (`main`, `dev`), autoría registrada y documentación técnica completa. |
-
----
-
-## 🎨 Diseño UX/UI y Mockups (Figma)
+## Diseño UX/UI y Mockups (Figma)
 
 🔗 **Proyecto interactivo en Figma:** [Traveling Together 503 — UI/UX Design System & Wireframes](https://www.figma.com/design/J6TpQFbYebH3Inas2APGMl/Traveling-Together-503---UI-UX-Design-System---Wireframes?node-id=3-2&p=f&t=paekpM9ihYITlpiu-0)
 
@@ -91,7 +75,7 @@ Enlace al vídeo de explicación: https://youtu.be/zgtcTXS0PQI
 
 ---
 
-## ⚙️ Instalación y Configuración Local
+## Instalación y Configuración Local
 
 Si deseas correr este proyecto en tu entorno local, sigue estos pasos:
 
@@ -133,7 +117,7 @@ El proyecto sigue una estructura limpia utilizando el App Router de Next.js:
 
 ---
 
-## 📱 Aplicación Móvil (React Native / Expo — Fase 2)
+## Aplicación Móvil (React Native / Expo — Fase 2)
 
 La carpeta [`mobile/`](./mobile) contiene la aplicación móvil para Android conectada al mismo ecosistema Firebase y API REST:
 
@@ -170,12 +154,12 @@ node scripts/test-firestore-rules.mjs
 
 ---
 
-## 👥 Equipo de Desarrollo
+## Equipo de Desarrollo
 Kevin Alexander Del Cid Ponce DP191337 - Desarrollador
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 Este proyecto se distribuye bajo la licencia **Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)**.
 
