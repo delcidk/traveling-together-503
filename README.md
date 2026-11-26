@@ -1,5 +1,5 @@
-Enlace al documento PDF de Etapa 3: https://drive.google.com/file/d/1KOHLDgFJIulyrLJw6d-6d-y6ccrckkes/view?usp=drive_link
-Enlace al vídeo de explicación: https://youtu.be/zgtcTXS0PQI
+
+Enlace al vídeo de la defensa final: https://youtu.be/dJZtuGhiBWs
 
 # Traveling Together 503 — Solución Multiplataforma (Web + Móvil)
 
